@@ -1,0 +1,20 @@
+# Временные файлы и результаты сборки Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.tlog
+*.log
+*.exe
+*.dll
+*.lib
+*.exp
+TestResults/
